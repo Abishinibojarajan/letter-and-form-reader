@@ -37,7 +37,6 @@ def extract_text(uploaded_file):
         # OCR scanned PDF pages
         from PIL import Image
         import pytesseract
-        from io import BytesIO
         chunks = []
         for page in doc:
             pix = page.get_pixmap(matrix=fitz.Matrix(2, 2))
