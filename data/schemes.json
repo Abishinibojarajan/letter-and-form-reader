@@ -1,23 +1,17 @@
+
 [
   {
-    "name": "MyScheme – மத்திய மற்றும் மாநில அரசு திட்டங்கள்",
-    "scope": "மத்திய + மாநிலம்",
-    "category": "அனைத்துத் திட்டங்கள்",
-    "description": "வயது, வசிப்பிடம், தொழில் மற்றும் தேவைக்கேற்ப மத்திய மற்றும் மாநில அரசு திட்டங்களைத் தேடலாம். தகுதி, நன்மைகள் மற்றும் விண்ணப்ப விவரங்களைச் சரிபார்க்கலாம்.",
-    "url": "https://www.myscheme.gov.in/ta"
-  },
-  {
-    "name": "தமிழ்நாடு அரசு திட்டங்கள்",
-    "scope": "தமிழ்நாடு",
-    "category": "அனைத்துத் திட்டங்கள்",
-    "description": "தமிழ்நாடு அரசின் பல்வேறு துறைகளின் திட்டங்கள் மற்றும் திட்ட விவரங்களைப் பார்க்கலாம்.",
+    "name": "Tamil Nadu Government Schemes",
+    "category": "General",
+    "scope": "Tamil Nadu",
+    "description": "Tamil Nadu government schemes official information.",
     "url": "https://www.tn.gov.in/schemes.php"
   },
   {
-    "name": "தமிழ்நாடு திட்ட வாரியான தேடல்",
-    "scope": "தமிழ்நாடு",
-    "category": "திட்டத் தேடல்",
-    "description": "திட்டங்களின் பெயர், துறை மற்றும் பயனாளிகள் அடிப்படையில் தமிழ்நாடு அரசு திட்டங்களைத் தேடலாம்.",
-    "url": "https://www.tn.gov.in/scheme_wise.php"
+    "name": "Central Government Schemes",
+    "category": "General",
+    "scope": "Central",
+    "description": "Central government schemes information in Tamil.",
+    "url": "https://www.myscheme.gov.in/ta"
   }
 ]
