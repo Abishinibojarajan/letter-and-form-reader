@@ -1,4 +1,4 @@
-
+from io import BytesIO
 import streamlit as st
 import html
 from modules.common import extract_text, ai_explain, speak_tamil
