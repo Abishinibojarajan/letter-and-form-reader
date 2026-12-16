@@ -15,10 +15,16 @@ def render_schemes():
     if q:
         filtered = [x for x in filtered if q.lower() in (x["name"] + x["category"] + x["description"]).lower()]
     for item in filtered:
-        with st.expander(f'{item["name"]} — {item["scope"]}'):
+       with st.expander(f'{item["name"]} — {item["scope"]}'):
             st.write(item["description"])
             st.caption("வகை: " + item["category"])
-            st.markdown(f'[அதிகாரப்பூர்வ இணையதளம்]({item["url"]})')
+
+            st.link_button(
+            "🔗 அதிகாரப்பூர்வ இணையதளம்",
+            item["url"],
+            use_container_width=True
+            )
+
             speak_tamil(item["description"])
     st.info("இந்த பதிப்பில் திட்ட விவரங்கள் முழுமையான அல்லது நேரடி eligibility database அல்ல. சமீபத்திய தகுதி, நன்மைகள், ஆவணங்கள் மற்றும் விண்ணப்ப காலக்கெடுவை அதிகாரப்பூர்வ தளத்தில் சரிபார்க்கவும்.")
     st.markdown("**அதிகாரப்பூர்வ தேடல் தளங்கள்:**")
